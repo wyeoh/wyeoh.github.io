@@ -432,44 +432,7 @@ The paper demonstrates that the use of GPUs provides significant advantages in t
   bibtex_show={true},    
   about-selected={true},
   project-selected={true},
-  project={map},
-  project={federated-multiagent-learning},
-}
-
-@inproceedings{conf/aamas/VasileiouRTY26,
-  author       = {Stylianos Loukas Vasileiou and
-                  Antonio Rago and
-                  Francesca Toni and
-                  William Yeoh},
-  title        = {Argumentative Human-AI Decision-Making: Toward AI Agents That Reason With Us, Not For Us},
-  booktitle    = {International Conference on Autonomous Agents and Multiagent Systems},
-  pages        = {3881--3886},
-  year         = {2026},
-  abbr       = {AAMAS},  
-  abstract = {Computational argumentation offers formal frameworks for transparent, verifiable reasoning but has traditionally been limited by its reliance on domain-specific information and extensive feature engineering. In contrast, LLMs excel at processing unstructured text, yet their opaque nature makes their reasoning difficult to evaluate and trust. We argue that the convergence of these fields will lay the foundation for a new paradigm: Argumentative Human-AI Decision-Making. We analyze how the synergy of argumentation framework mining, argumentation framework synthesis, and argumentative reasoning enables agents that do not just justify decisions, but engage in dialectical processes where decisions are contestable and revisable -- reasoning with humans rather than for them. This convergence of computational argumentation and LLMs is essential for human-aware, trustworthy AI in high-stakes domains.},
-  pdf={aamas-VasileiouRTY26.pdf},  
-  bibtex_show={true},    
-  about-selected={true},
-  project-selected={true},
-  project={xaip},
-}
-
-@inproceedings{conf/aamas/PicardYZ26,
-  author       = {Gauthier Picard and
-                  William Yeoh and
-                  Roie Zivan},
-  title        = {Agentic {LLM}s and Distributed Constraint Reasoning: A Symbiotic Perspective for Neurosymbolic Multi-Agent Systems},
-  booktitle    = {International Conference on Autonomous Agents and Multiagent Systems},
-  pages        = {3858--3863},
-  year         = {2026},
-  abbr       = {AAMAS},  
-  abstract = {Distributed Constraint Reasoning (DCR) has long provided a principled framework for modeling and solving multi-agent coordination and optimization problems. However, its practical adoption in real-world, human-centric domains has been hindered by the challenge of translating human intentions, preferences, and constraints into formal symbolic models. At the same time, recent advances in LLMs have enabled powerful agentic capabilities, including natural language understanding, flexible reasoning, and interactive problem solving, but these systems lack the formal rigor and guarantees needed for scalable multi-agent coordination. In this paper, we argue that the convergence of these two paradigms offers a timely and transformative opportunity. We articulate several synergistic research directions: leveraging LLMs for translating natural language into DCR specifications, eliciting and refining user preferences, and enhancing inter-agent communication; and conversely, applying DCR models and algorithms to improve coordination, structured reasoning, resource allocation, and communication sensitivity in Agentic LLM systems. Together, these threads point toward hybrid neurosymbolic systems that combine the adaptability of LLMs with the mathematical rigor of DCR.},
-  pdf={aamas-PicardYZ26.pdf},  
-  bibtex_show={true},    
-  about-selected={true},
-  project-selected={true},
-  project={federated-multiagent-learning},
-  project={dcop},  
+  project={map federated-multiagent-learning},
 }
 
 @inproceedings{conf/aamas/KumarY26,
@@ -503,7 +466,7 @@ Empirical evaluations across diverse domains—including dynamic ridesharing, ho
   abstract = {In human-AI interaction, effective communication relies on aligning the AI agent’s model with the human user’s mental model, a process known as model reconciliation. However, existing model reconciliation approaches predominantly assume deterministic models, overlooking the fact that human knowledge is often uncertain or probabilistic. To bridge this gap, we present a probabilistic model reconciliation framework that resolves inconsistencies in MPE outcome probabilities between an agent’s and a user’s models. Our approach is built on probabilistic logic programming (PLP) using ProbLog, where explanations are generated as cost-optimal model updates that reconcile these probabilistic differences. We develop two search algorithms -- a generic baseline and an optimized version. The latter is guided by theoretical insights and further extended with greedy and weighted variants to enhance scalability and efficiency. Our approach is validated through a user study on explanation types and computational experiments showing that the optimized version consistently outperforms the generic baseline.},
   pdf={nips-TangVDY25.pdf},  
   bibtex_show={true},    
-  about-selected={true},
+  about-selected={false},
   project-selected={true},      
   project={xaip},        
 }
@@ -683,7 +646,7 @@ In this paper, we introduce Latency-Aware Monotonic Distributed Local Search-2 (
   abstract = {The introduction of social media websites touted the idea of global communication — exposing users to a worldwide audience and a diverse range of experiences, opinions, and debates. Unfortunately, studies have shown that social networks have instead contributed to growing levels of polarization in society across a wide variety of issues. Social media websites employ algorithmic filtering strategies to drive engagement, which can lead to the formation of filter bubbles and increased levels of polarization. In this paper, we introduce features of affective polarization — feelings towards one’s in-group and out-group — into an opinion dynamics model. Specifically, we show that incorporating a negative out-group stereotype into the opinion dynamics model (1) affects the level of polarization present among agents in the network; (2) changes the effectiveness of algorithmic filtering strategies; and (3) is exacerbated by the presence of extremists in the network. Hence, the inclusion of an affective group mechanism in opinion dynamics modeling provides novel insights into the effects of algorithmic filtering strategies on the extremity of opinions in social networks.},
   pdf={aamas-Springsteen0C24.pdf},  
   bibtex_show={true},    
-  about-selected={true},
+  about-selected={false},
 }
 
 @inproceedings{conf/dx/NatanSK0S24,
@@ -1932,10 +1895,63 @@ In contrast with our research, existing work, especially on GRD problems, has fo
   about-selected={false},
 }
 
+%% position papers
+
+@inproceedings{conf/aamas/VasileiouRTY26,
+  author       = {Stylianos Loukas Vasileiou and
+                  Antonio Rago and
+                  Francesca Toni and
+                  William Yeoh},
+  title        = {Argumentative Human-AI Decision-Making: Toward AI Agents That Reason With Us, Not For Us},
+  booktitle    = {International Conference on Autonomous Agents and Multiagent Systems},
+  pages        = {3881--3886},
+  year         = {2026},
+  abbr       = {AAMAS},  
+  abstract = {Computational argumentation offers formal frameworks for transparent, verifiable reasoning but has traditionally been limited by its reliance on domain-specific information and extensive feature engineering. In contrast, LLMs excel at processing unstructured text, yet their opaque nature makes their reasoning difficult to evaluate and trust. We argue that the convergence of these fields will lay the foundation for a new paradigm: Argumentative Human-AI Decision-Making. We analyze how the synergy of argumentation framework mining, argumentation framework synthesis, and argumentative reasoning enables agents that do not just justify decisions, but engage in dialectical processes where decisions are contestable and revisable -- reasoning with humans rather than for them. This convergence of computational argumentation and LLMs is essential for human-aware, trustworthy AI in high-stakes domains.},
+  pdf={aamas-VasileiouRTY26.pdf},  
+  bibtex_show={true},    
+  about-selected={true},
+  project-selected={true},
+  project={xaip},
+}
+
+@inproceedings{conf/aamas/PicardYZ26,
+  author       = {Gauthier Picard and
+                  William Yeoh and
+                  Roie Zivan},
+  title        = {Agentic {LLM}s and Distributed Constraint Reasoning: A Symbiotic Perspective for Neurosymbolic Multi-Agent Systems},
+  booktitle    = {International Conference on Autonomous Agents and Multiagent Systems},
+  pages        = {3858--3863},
+  year         = {2026},
+  abbr       = {AAMAS},  
+  abstract = {Distributed Constraint Reasoning (DCR) has long provided a principled framework for modeling and solving multi-agent coordination and optimization problems. However, its practical adoption in real-world, human-centric domains has been hindered by the challenge of translating human intentions, preferences, and constraints into formal symbolic models. At the same time, recent advances in LLMs have enabled powerful agentic capabilities, including natural language understanding, flexible reasoning, and interactive problem solving, but these systems lack the formal rigor and guarantees needed for scalable multi-agent coordination. In this paper, we argue that the convergence of these two paradigms offers a timely and transformative opportunity. We articulate several synergistic research directions: leveraging LLMs for translating natural language into DCR specifications, eliciting and refining user preferences, and enhancing inter-agent communication; and conversely, applying DCR models and algorithms to improve coordination, structured reasoning, resource allocation, and communication sensitivity in Agentic LLM systems. Together, these threads point toward hybrid neurosymbolic systems that combine the adaptability of LLMs with the mathematical rigor of DCR.},
+  pdf={aamas-PicardYZ26.pdf},  
+  bibtex_show={true},    
+  about-selected={true},
+  project-selected={true},
+  project={dcop federated-multiagent-learning},
+}
+
+
 %% demos
 
+@inproceedings{conf/aaai/Vasileiou025,
+  author       = {Stylianos Loukas Vasileiou and
+                  William Yeoh},
+  title        = {{TRACE-CS:} {A} Synergistic Approach to Explainable Course Scheduling Using {LLM}s and Logic},
+  booktitle    = {{AAAI} Conference on Artificial Intelligence},
+  pages        = {29706--29708},
+  year         = {2025},
+  abbr       = {AAAI},  
+  abstract = {We present TRACE-cs, a novel hybrid system that combines symbolic reasoning with large language models (LLMs) to address contrastive queries in scheduling problems. TRACE-cs leverages SAT solving techniques to encode scheduling constraints and generate explanations for user queries, while utilizing an LLM to process the user queries into logical clauses as well as refine the explanations generated by the symbolic solver to natural language sentences. By integrating these components, our approach demonstrates the potential of combining symbolic methods with LLMs to create explainable AI agents with correctness guarantees.},
+  pdf={aaai-Vasileiou025.pdf},  
+  bibtex_show={true},    
+  about-selected={false},
+  project-selected={true},    
+  project={xaip},      
+}
 
-@inproceedings{DBLP:conf/aaai/WayllaceHHHM0O20,
+@inproceedings{conf/aaai/WayllaceHHHM0O20,
   author       = {Christabel Wayllace and
                   Sunwoo Ha and
                   Yuchen Han and
@@ -1954,5 +1970,4 @@ In contrast with our research, existing work, especially on GRD problems, has fo
   about-selected={false},
   project-selected={true},    
   project={grd},      
-
 }
